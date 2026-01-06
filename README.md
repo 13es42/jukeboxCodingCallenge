@@ -67,3 +67,14 @@ Good luck and looking forward to meeting with you!
     - Add the Jukebox engineers as reviewers
     - Write a description of anything we should know and describing the work you did
 3. Let your interview coordinator know you are all done!
+
+
+
+## Things I didn't get to but would have liked if I had more time
+
+1. Fix fetch to pokemon list to only get like 20 and then pull again with a pagination solution
+2. add a search function
+3. a scroll that would let you go to any part of the list to view the page
+4. click on the evolution chain to be brought to the pokemon clicked on.
+5. have a greater details page from the list of pokemon to view more information.
+6. cache like 2-4 pages in either direction so it wouldn't have to load on every page to get all the info.
